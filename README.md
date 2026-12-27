@@ -40,7 +40,7 @@ Bare-metal PPG, heart rate (BPM), SpO2, and respiration rate (RPM) monitor on AT
 4. **SpO2 Estimation:** Ratio-of-ratios calculation from Red and IR AC/DC components using the linear approximation `104.0 - 17.0 * R` with smoothing.
 
 ## Notes
-- **Arduino Prototype (`sketch_nov20a.ino`):** Included for reference as the initial test stage before porting to ATmega32. *Disclaimer: The original Arduino base code is not mine—I edited and adapted it to fit this project.*
+- **Arduino Prototype (`sketch_nov20a.ino`):** Included for reference as the initial test stage before porting to ATmega32. *Disclaimer: The original Arduino base code is not mine, I edited and adapted it to fit this project.*
 
 ## Output / Signal Plot
 
