@@ -41,5 +41,5 @@ Bare-metal PPG, heart rate (BPM), SpO2, and respiration rate (RPM) monitor on AT
 
 ## Output / Signal Plot
 
-![Raw PPG Signal](<img width="872" height="442" alt="352254ff-69af-4958-b5e5-ed187f11c5f6" src="https://github.com/user-attachments/assets/7c6fcce3-d44f-4de9-b775-3ebbd748f7af" />
-)
+![Raw PPG Signal](
+<img width="872" height="442" alt="image" src="https://github.com/user-attachments/assets/c795d229-93b5-4ab2-b292-0ef82344d685" />)
