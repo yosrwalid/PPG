@@ -38,3 +38,8 @@ Bare-metal PPG, heart rate (BPM), SpO2, and respiration rate (RPM) monitor on AT
 2. **Heart Rate (BPM):** Adaptive peak threshold with beat-to-beat interval validation (350–1400 ms) and a 4-beat history buffer for smoothing.
 3. **Respiration Rate (RPM):** Combines Respiratory-Induced Intensity Variation (RIIV from dual-speed baseline filters) and Respiratory Sinus Arrhythmia (RSA from beat-interval variation). Resets to `0` if no breath is detected for 10 seconds.
 4. **SpO2 Estimation:** Ratio-of-ratios calculation from Red and IR AC/DC components using the linear approximation `104.0 - 17.0 * R` with smoothing.
+
+## Output / Signal Plot
+
+![Raw PPG Signal](<img width="872" height="442" alt="352254ff-69af-4958-b5e5-ed187f11c5f6" src="https://github.com/user-attachments/assets/7c6fcce3-d44f-4de9-b775-3ebbd748f7af" />
+)
