@@ -44,3 +44,6 @@ Bare-metal PPG, heart rate (BPM), SpO2, and respiration rate (RPM) monitor on AT
 ### Raw PPG Signal
 
 <img width="872" height="442" alt="image" src="https://github.com/user-attachments/assets/c795d229-93b5-4ab2-b292-0ef82344d685" />
+
+## Notes
+- **Arduino Prototype (`sketch_nov20a.ino`):** Included for reference as the initial test stage before porting to ATmega32. *Disclaimer: The original Arduino base code is not mine—I edited and adapted it to fit this project.*
