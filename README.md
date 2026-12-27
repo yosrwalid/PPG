@@ -39,11 +39,13 @@ Bare-metal PPG, heart rate (BPM), SpO2, and respiration rate (RPM) monitor on AT
 3. **Respiration Rate (RPM):** Combines Respiratory-Induced Intensity Variation (RIIV from dual-speed baseline filters) and Respiratory Sinus Arrhythmia (RSA from beat-interval variation). Resets to `0` if no breath is detected for 10 seconds.
 4. **SpO2 Estimation:** Ratio-of-ratios calculation from Red and IR AC/DC components using the linear approximation `104.0 - 17.0 * R` with smoothing.
 
+## Notes
+- **Arduino Prototype (`sketch_nov20a.ino`):** Included for reference as the initial test stage before porting to ATmega32. *Disclaimer: The original Arduino base code is not mine—I edited and adapted it to fit this project.*
+
 ## Output / Signal Plot
 
 ### Raw PPG Signal
 
 <img width="872" height="442" alt="image" src="https://github.com/user-attachments/assets/c795d229-93b5-4ab2-b292-0ef82344d685" />
 
-## Notes
-- **Arduino Prototype (`sketch_nov20a.ino`):** Included for reference as the initial test stage before porting to ATmega32. *Disclaimer: The original Arduino base code is not mine—I edited and adapted it to fit this project.*
+
