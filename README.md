@@ -24,6 +24,8 @@ Bare-metal PPG, heart rate (BPM), SpO2, and respiration rate (RPM) monitor on AT
 | GND | `GND` | Common ground |
 
 #### MAX30100 → Silicon Labs CP210x (USB-to-UART)
+| MAX30100 Pin | CP210x Pin | Notes |
+|---|---|---|
 | VIN | `3.3V` | Power for MAX30100 module |
 
 ## Build & Firmware Details
